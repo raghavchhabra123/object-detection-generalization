@@ -1,0 +1,5 @@
+model,dataset,precision,recall,map50,map50_95,images,notes
+yolov8n,true_test,0.846,0.639,0.727,0.433,2980,
+yolov8n,synthetic_test,0.290,0.161,0.132,0.0611,40,mixed detect-segment export warning; boxes used
+yolov8m,true_test,0.884,0.797,0.860,0.572,2980,
+yolov8m,synthetic_test,0.175,0.147,0.153,0.0787,40,mixed detect-segment export warning; boxes used

@@ -1,0 +1,16 @@
+# Model weights (too large for GitHub)
+*.pt
+
+# YOLO training outputs
+runs/
+
+# Resume (not project code)
+RaghavChhabraResume_Updated.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

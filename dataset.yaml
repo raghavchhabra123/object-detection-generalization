@@ -1,0 +1,18 @@
+path: dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 11
+names:
+  - biker
+  - car
+  - pedestrian
+  - trafficLight
+  - trafficLight-Green
+  - trafficLight-GreenLeft
+  - trafficLight-Red
+  - trafficLight-RedLeft
+  - trafficLight-Yellow
+  - trafficLight-YellowLeft
+  - truck
